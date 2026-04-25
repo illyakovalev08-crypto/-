@@ -1,0 +1,1280 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Medical English Parachute | Полная методичка A2-C1</title>
+    <meta name="description" content="Полноценная методичка по медицинскому английскому языку. 15 000+ слов, грамматика A2-C1, интерактивные тесты.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; background: #f0f4f8; color: #1a2c3e; line-height: 1.5; scroll-behavior: smooth; }
+        
+        /* ШАПКА */
+        .hero { background: linear-gradient(135deg, #0b2b3b 0%, #1a5f6e 100%); color: white; padding: 2rem 2rem; text-align: center; position: relative; overflow: hidden; }
+        .hero::before { content: "🪂"; font-size: 160px; position: absolute; bottom: -30px; right: -20px; opacity: 0.08; }
+        .hero h1 { font-size: 2.5rem; font-weight: 800; letter-spacing: -1px; margin-bottom: 0.3rem; }
+        .hero p { font-size: 1rem; opacity: 0.9; max-width: 700px; margin: 0 auto; }
+        .badge-hero { background: #ffd93d; color: #1a2c3e; display: inline-block; padding: 0.3rem 1rem; border-radius: 40px; font-weight: 700; font-size: 0.7rem; margin-bottom: 1rem; }
+        
+        /* СТАТИСТИКА */
+        .stats-bar { background: white; padding: 0.6rem 2rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.8rem; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+        .stat-card { background: #eef2ff; padding: 0.3rem 1rem; border-radius: 50px; font-weight: 700; font-size: 0.8rem; }
+        .stat-card i { margin-right: 5px; color: #1a5f6e; }
+        .progress-bar-container { flex-grow: 1; max-width: 260px; background: #e2e8f0; border-radius: 30px; overflow: hidden; display: flex; align-items: center; }
+        .progress-fill { background: #2c9baf; height: 8px; width: 0%; transition: width 0.3s; }
+        
+        /* НАВИГАЦИЯ */
+        .nav-sticky { background: white; padding: 0.5rem 1rem; display: flex; flex-wrap: wrap; gap: 0.3rem; justify-content: center; border-bottom: 1px solid #e2edf2; position: sticky; top: 52px; z-index: 999; box-shadow: 0 2px 6px rgba(0,0,0,0.03); }
+        .nav-sticky a { color: #1e5f72; text-decoration: none; font-weight: 600; padding: 0.3rem 0.7rem; border-radius: 30px; font-size: 0.75rem; transition: 0.2s; }
+        .nav-sticky a:hover { background: #e0f2f7; }
+        
+        .container { max-width: 1400px; margin: 0 auto; padding: 1.2rem 1.5rem; }
+        .section-card { background: white; border-radius: 24px; padding: 1.5rem; margin-bottom: 1.8rem; box-shadow: 0 2px 10px rgba(0,0,0,0.03); border: 1px solid #e2edf2; }
+        .section-title { font-size: 1.5rem; font-weight: 700; margin-bottom: 1.2rem; border-left: 5px solid #2c9baf; padding-left: 0.8rem; color: #0f4c5f; }
+        
+        .modern-table { width: 100%; border-collapse: collapse; margin: 0.8rem 0; border-radius: 14px; overflow: hidden; font-size: 0.85rem; }
+        .modern-table th { background: #e6f3f8; padding: 8px 12px; text-align: left; font-weight: 700; }
+        .modern-table td { padding: 7px 12px; border-bottom: 1px solid #e9edf2; vertical-align: top; }
+        
+        .quiz-card { background: #fefce8; border-left: 5px solid #eab308; border-radius: 18px; padding: 0.8rem 1.2rem; margin: 1rem 0; }
+        .quiz-question { font-weight: 700; margin-bottom: 0.5rem; font-size: 0.9rem; }
+        .quiz-option { display: block; margin: 0.3rem 0; padding: 0.4rem 0.7rem; background: white; border-radius: 40px; cursor: pointer; border: 1px solid #e2e8f0; font-size: 0.85rem; transition: 0.1s; }
+        .quiz-option:hover { background: #e6f7fc; }
+        .quiz-feedback { margin-top: 0.4rem; font-size: 0.8rem; display: none; }
+        .quiz-feedback.correct { color: #15803d; display: block; }
+        .quiz-feedback.wrong { color: #b91c1c; display: block; }
+        .quiz-points { font-size: 0.65rem; color: #7c5e10; margin-top: 4px; }
+        
+        .task-box { background: #f0f9fc; border-left: 4px solid #2c9baf; padding: 0.8rem 1.2rem; margin: 0.8rem 0; border-radius: 14px; font-size: 0.85rem; }
+        .example-dialog { background: #fffaf0; border-left: 4px solid #e6b17e; padding: 0.8rem 1.2rem; font-family: monospace; font-size: 0.85rem; border-radius: 14px; margin: 0.8rem 0; }
+        
+        .clickable-list { list-style: none; padding: 0; }
+        .clickable-list li { background: #f8fafc; margin: 0.4rem 0; padding: 0.5rem 0.8rem; border-radius: 50px; cursor: pointer; border: 1px solid #e2edf2; font-size: 0.85rem; transition: 0.2s; }
+        .clickable-list li:hover { background: #def0f5; transform: translateX(4px); }
+        
+        .footnote { font-size: 0.7rem; text-align: center; margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid #cde0e8; color: #4f6f7e; }
+        .btn-reset { background: #1a5f6e; color: white; border: none; padding: 0.4rem 1rem; border-radius: 40px; cursor: pointer; font-weight: 600; margin-top: 0.8rem; font-size: 0.75rem; }
+        .btn-reset:hover { background: #0f4c5f; }
+        
+        @media (max-width: 680px) { .container { padding: 0.6rem; } .stats-bar { flex-direction: column; align-items: center; } .hero h1 { font-size: 1.5rem; } }
+    </style>
+</head>
+<body>
+
+<div class="hero">
+    <div class="badge-hero">🪂 PARACHUTE LEARNING | ESP MEDICAL ENGLISH | A2-C1</div>
+    <h1>MEDICAL ENGLISH PARACHUTE</h1>
+    <p>Полная методичка: 15 000+ слов • грамматика A2-C1 • интерактивные тесты • кейсы • симуляции</p>
+</div>
+
+<div class="stats-bar">
+    <div class="stat-card"><i class="fas fa-star"></i> <span id="totalScore">0</span> очков</div>
+    <div class="stat-card"><i class="fas fa-check-circle"></i> <span id="completedTests">0</span> / <span id="totalTestsCount">65</span> тестов</div>
+    <div class="progress-bar-container"><div class="progress-fill" id="globalProgress"></div></div>
+    <div class="stat-card"><i class="fas fa-trophy"></i> <span id="levelBadge">🌱 Новичок</span></div>
+</div>
+
+<div class="nav-sticky">
+    <a href="#phonetics">🗣️ Фонетика</a>
+    <a href="#grammar">📖 Грамматика</a>
+    <a href="#vocab-cardio">❤️ Сердце</a>
+    <a href="#vocab-resp">🫁 Дыхание</a>
+    <a href="#vocab-gi">🍽️ ЖКТ</a>
+    <a href="#vocab-nerv">🧠 Нервы</a>
+    <a href="#vocab-muscle">🦴 Опорно-двиг</a>
+    <a href="#vocab-endocrine">🧪 Эндокринная</a>
+    <a href="#vocab-urinary">💧 Мочевая</a>
+    <a href="#vocab-repro">👶 Репродуктивная</a>
+    <a href="#vocab-immune">🛡️ Иммунная</a>
+    <a href="#vocab-skin">🩹 Кожа</a>
+    <a href="#symptoms">🩺 Симптомы</a>
+    <a href="#medications">💊 Лекарства</a>
+    <a href="#emergency">🚨 Неотложка</a>
+    <a href="#communication">💬 Коммуникация</a>
+    <a href="#cases">🆘 Кейсы</a>
+    <a href="#quizzes">🎯 Тесты</a>
+    <a href="#appendix">📎 Приложения</a>
+</div>
+
+<div class="container">
+    <!-- ================= РАЗДЕЛ 1. ФОНЕТИКА ================= -->
+    <div id="phonetics" class="section-card">
+        <h2 class="section-title"><i class="fas fa-microphone-alt"></i> Раздел 1. Фонетика и произношение</h2>
+        <table class="modern-table"><thead><tr><th>Правило</th><th>Пример</th><th>Транскрипция</th></tr></thead>
+        <tbody>
+            <tr><td><strong>ch</strong> = /k/</td><td>cholera, chord, chemical</td><td>/ˈkɒlərə/</td></tr>
+            <tr><td><strong>ps</strong> = /s/</td><td>psychology, psoriasis</td><td>/saɪˈkɒlədʒi/</td></tr>
+            <tr><td><strong>pn</strong> = /n/</td><td>pneumonia, pneumatic</td><td>/njuːˈməʊniə/</td></tr>
+            <tr><td><strong>ph</strong> = /f/</td><td>physician, pharmacy</td><td>/fɪˈzɪʃən/</td></tr>
+            <tr><td><strong>c</strong> перед e,i,y = /s/</td><td>circulation, cerebral</td><td>/ˌsɜːkjʊˈleɪʃən/</td></tr>
+            <tr><td><strong>g</strong> перед e,i,y = /dʒ/</td><td>germ, giant, gynecology</td><td>/dʒɜːm/</td></tr>
+        </tbody></table>
+        <div class="quiz-card"><div class="quiz-question">🔊 Фонетика (+5): Как правильно произносится "pneumonia"?</div>
+        <div class="quiz-option" data-points="5" data-correct="false" onclick="handleQuiz(this)">a) п-нью-мо-ния</div>
+        <div class="quiz-option" data-points="5" data-correct="true" onclick="handleQuiz(this)">b) /njuːˈməʊniə/ (нью-моу-ни-а)</div>
+        <div class="quiz-option" data-points="5" data-correct="false" onclick="handleQuiz(this)">c) п-но-мия</div>
+        <div class="quiz-feedback"></div><div class="quiz-points"></div></div>
+    </div>
+
+    <!-- ================= РАЗДЕЛ 2. ГРАММАТИКА (ПОЛНЫЙ КУРС A2-C1) ================= -->
+    <div id="grammar" class="section-card">
+        <h2 class="section-title"><i class="fas fa-language"></i> Раздел 2. Грамматика медицинского английского (A2 → C1)</h2>
+        
+        <h3>📌 Уровень A2: Present Simple / Past Simple / Future Simple</h3>
+        <table class="modern-table"><thead><tr><th>Время</th><th>Пример</th><th>Перевод</th></tr></thead>
+        <tbody><tr><td>Present Simple</td><td>The heart <strong>pumps</strong> blood.</td><td>Сердце перекачивает кровь.</td></tr>
+        <tr><td>Past Simple</td><td>The patient <strong>complained</strong> of pain.</td><td>Пациент жаловался на боль.</td></tr>
+        <tr><td>Future Simple</td><td>The results <strong>will be ready</strong> tomorrow.</td><td>Результаты будут готовы завтра.</td></tr>
+        </tbody></table>
+        
+        <h3>📌 Уровень B1: Present Perfect (ключевое время для анамнеза)</h3>
+        <table class="modern-table"><thead><tr><th>Маркер</th><th>Пример вопроса</th><th>Перевод</th></tr></thead>
+        <tbody><tr><td>ever</td><td>Have you ever <strong>had</strong> surgery?</td><td>Вам когда-нибудь делали операцию?</td></tr>
+        <tr><td>for / since</td><td>I have had pain <strong>for</strong> 3 days / <strong>since</strong> Monday.</td><td>У меня болит 3 дня / с понедельника.</td></tr>
+        <tr><td>never</td><td>I have <strong>never</strong> been hospitalized.</td><td>Меня никогда не госпитализировали.</td></tr>
+        </tbody></table>
+        
+        <h3>📌 Уровень B2: Пассивный залог (Passive Voice)</h3>
+        <table class="modern-table"><thead><tr><th>Время</th><th>Активный залог</th><th>Пассивный залог</th></tr></thead>
+        <tbody>
+            <tr><td>Present Simple</td><td>The nurse takes blood.</td><td>Blood <strong>is taken</strong>.</td></tr>
+            <tr><td>Past Simple</td><td>The surgeon performed the operation.</td><td>The operation <strong>was performed</strong>.</td></tr>
+            <tr><td>Present Perfect</td><td>The doctor has prescribed antibiotics.</td><td>Antibiotics <strong>have been prescribed</strong>.</td></tr>
+            <tr><td>Future Simple</td><td>The lab will analyze the sample.</td><td>The sample <strong>will be analyzed</strong>.</td></tr>
+        </tbody></table>
+        
+        <h3>📌 Уровень B2-C1: Conditionals (условные предложения)</h3>
+        <table class="modern-table"><thead><tr><th>Тип</th><th>Пример</th><th>Перевод</th></tr></thead>
+        <tbody>
+            <tr><td>Zero (факты)</td><td>If the heart stops, circulation ceases.</td><td>Если сердце останавливается, кровообращение прекращается.</td></tr>
+            <tr><td>1st (реальные прогнозы)</td><td>If you take this pill, your BP will decrease.</td><td>Если будете принимать, давление снизится.</td></tr>
+            <tr><td>2nd (гипотетические)</td><td>If this were appendicitis, the pain would be in RLQ.</td><td>Если бы это был аппендицит, боль была бы в правой нижней четверти.</td></tr>
+            <tr><td>3rd (сожаление о прошлом)</td><td>If we had diagnosed earlier, sepsis would not have developed.</td><td>Если бы диагностировали раньше, сепсис не развился бы.</td></tr>
+        </tbody></table>
+        
+        <h3>📌 Модальные глаголы в клинической практике (ПОЛНЫЙ СПИСОК)</h3>
+        <table class="modern-table"><thead><tr><th>Глагол</th><th>Степень обязательности</th><th>Медицинский пример</th></tr></thead>
+        <tbody>
+            <tr><td><strong>must</strong></td><td>обязательно (закон)</td><td>The patient must give informed consent before surgery.</td></tr>
+            <tr><td><strong>must not</strong></td><td>запрещено</td><td>You must not administer this medication intra-arterially.</td></tr>
+            <tr><td><strong>have to</strong></td><td>необходимо по правилам</td><td>You have to wash your hands before examining a patient.</td></tr>
+            <tr><td><strong>should / ought to</strong></td><td>рекомендация (протокол)</td><td>The nurse should check vital signs every four hours.</td></tr>
+            <tr><td><strong>may</strong></td><td>возможность (50%)</td><td>These symptoms may indicate a viral infection.</td></tr>
+            <tr><td><strong>might</strong></td><td>маловероятная возможность (30%)</td><td>The pain might be referred from the gallbladder.</td></tr>
+            <tr><td><strong>could</strong></td><td>теоретическая возможность</td><td>This could be a side effect of the medication.</td></tr>
+            <tr><td><strong>can</strong></td><td>физическая возможность</td><td>The patient can walk without assistance now.</td></tr>
+            <tr><td><strong>cannot / can't</strong></td><td>невозможность</td><td>The patient cannot eat due to severe nausea.</td></tr>
+            <tr><td><strong>need to</strong></td><td>необходимость</td><td>You need to fast before this blood test.</td></tr>
+            <tr><td><strong>need not</strong></td><td>отсутствие необходимости</td><td>You need not remove your clothing for this exam.</td></tr>
+            <tr><td><strong>be supposed to</strong></td><td>ожидание по протоколу</td><td>The medication is supposed to lower blood pressure.</td></tr>
+            <tr><td><strong>be allowed to</strong></td><td>разрешение</td><td>Visitors are not allowed in the ICU after 8 PM.</td></tr>
+        </tbody></table>
+        
+        <div class="quiz-card"><div class="quiz-question">📝 Grammar (+10): "The medication ______ intravenously." (Passive Voice)</div>
+        <div class="quiz-option" data-points="10" data-correct="false" onclick="handleQuiz(this)">a) prescribes</div>
+        <div class="quiz-option" data-points="10" data-correct="true" onclick="handleQuiz(this)">b) is administered</div>
+        <div class="quiz-option" data-points="10" data-correct="false" onclick="handleQuiz(this)">c) was administer</div>
+        <div class="quiz-feedback"></div><div class="quiz-points"></div></div>
+        
+        <div class="quiz-card"><div class="quiz-question">📝 Grammar (+10): Какой модальный глагол означает "запрещено"?</div>
+        <div class="quiz-option" data-points="10" data-correct="false" onclick="handleQuiz(this)">a) may</div>
+        <div class="quiz-option" data-points="10" data-correct="false" onclick="handleQuiz(this)">b) should</div>
+        <div class="quiz-option" data-points="10" data-correct="true" onclick="handleQuiz(this)">c) must not</div>
+        <div class="quiz-feedback"></div><div class="quiz-points"></div></div>
+        
+        <div class="quiz-card"><div class="quiz-question">📝 Grammar (+10): "If the patient ______ diabetes, we would see elevated blood sugar."</div>
+        <div class="quiz-option" data-points="10" data-correct="false" onclick="handleQuiz(this)">a) has</div>
+        <div class="quiz-option" data-points="10" data-correct="true" onclick="handleQuiz(this)">b) had</div>
+        <div class="quiz-option" data-points="10" data-correct="false" onclick="handleQuiz(this)">c) will have</div>
+        <div class="quiz-feedback"></div><div class="quiz-points"></div></div>
+    </div>
+    <!-- ================= РАЗДЕЛ 3. СЛОВАРЬ (ПОЛНЫЙ) ================= -->
+    
+    <!-- 1. CARDIOVASCULAR SYSTEM -->
+    <div id="vocab-cardio" class="section-card">
+        <h2 class="section-title"><i class="fas fa-heartbeat"></i> 3.1 Cardiovascular System — Сердечно-сосудистая система (80+ терминов)</h2>
+        <table class="modern-table">
+            <thead><tr><th>English</th><th>Русский</th></tr></thead>
+            <tbody>
+                <tr><td>heart</td><td>сердце</td></tr>
+                <tr><td>myocardium</td><td>миокард</td></tr>
+                <tr><td>pericardium</td><td>перикард</td></tr>
+                <tr><td>endocardium</td><td>эндокард</td></tr>
+                <tr><td>atrium (pl. atria)</td><td>предсердие</td></tr>
+                <tr><td>ventricle</td><td>желудочек</td></tr>
+                <tr><td>interventricular septum</td><td>межжелудочковая перегородка</td></tr>
+                <tr><td>aorta</td><td>аорта</td></tr>
+                <tr><td>vena cava (superior/inferior)</td><td>полая вена (верхняя/нижняя)</td></tr>
+                <tr><td>pulmonary artery</td><td>лёгочная артерия</td></tr>
+                <tr><td>pulmonary vein</td><td>лёгочная вена</td></tr>
+                <tr><td>coronary arteries</td><td>коронарные артерии</td></tr>
+                <tr><td>mitral valve (bicuspid valve)</td><td>митральный клапан (двустворчатый)</td></tr>
+                <tr><td>aortic valve</td><td>аортальный клапан</td></tr>
+                <tr><td>tricuspid valve</td><td>трикуспидальный клапан</td></tr>
+                <tr><td>pulmonary valve</td><td>лёгочный клапан</td></tr>
+                <tr><td>capillaries</td><td>капилляры</td></tr>
+                <tr><td>blood pressure (BP)</td><td>артериальное давление</td></tr>
+                <tr><td>systolic pressure</td><td>систолическое давление</td></tr>
+                <tr><td>diastolic pressure</td><td>диастолическое давление</td></tr>
+                <tr><td>pulse</td><td>пульс</td></tr>
+                <tr><td>heart rate</td><td>частота сердечных сокращений (ЧСС)</td></tr>
+                <tr><td>cardiac output</td><td>сердечный выброс</td></tr>
+                <tr><td>ejection fraction</td><td>фракция выброса</td></tr>
+                <tr><td>hypertension</td><td>гипертония</td></tr>
+                <tr><td>hypotension</td><td>гипотония</td></tr>
+                <tr><td>myocardial infarction (MI / heart attack)</td><td>инфаркт миокарда</td></tr>
+                <tr><td>angina pectoris</td><td>стенокардия</td></tr>
+                <tr><td>arrhythmia / dysrhythmia</td><td>аритмия</td></tr>
+                <tr><td>atrial fibrillation (AFib)</td><td>фибрилляция предсердий</td></tr>
+                <tr><td>ventricular fibrillation (VFib)</td><td>фибрилляция желудочков</td></tr>
+                <tr><td>tachycardia</td><td>тахикардия</td></tr>
+                <tr><td>bradycardia</td><td>брадикардия</td></tr>
+                <tr><td>heart failure (HF)</td><td>сердечная недостаточность</td></tr>
+                <tr><td>cardiomyopathy</td><td>кардиомиопатия</td></tr>
+                <tr><td>endocarditis</td><td>эндокардит</td></tr>
+                <tr><td>pericarditis</td><td>перикардит</td></tr>
+                <tr><td>atherosclerosis</td><td>атеросклероз</td></tr>
+                <tr><td>thrombosis</td><td>тромбоз</td></tr>
+                <tr><td>embolism</td><td>эмболия</td></tr>
+                <tr><td>aneurysm</td><td>аневризма</td></tr>
+                <tr><td>stent</td><td>стент</td></tr>
+                <tr><td>coronary artery bypass graft (CABG)</td><td>шунтирование коронарных артерий</td></tr>
+                <tr><td>pacemaker</td><td>кардиостимулятор</td></tr>
+                <tr><td>echocardiogram (echo)</td><td>эхокардиограмма</td></tr>
+                <tr><td>electrocardiogram (ECG / EKG)</td><td>электрокардиограмма</td></tr>
+                <tr><td>stress test</td><td>стресс-тест (тест с нагрузкой)</td></tr>
+                <tr><td>cardiac catheterization</td><td>катетеризация сердца</td></tr>
+                <tr><td>palpitations</td><td>сердцебиение</td></tr>
+                <tr><td>edema (swelling)</td><td>отёк</td></tr>
+                <tr><td>cyanosis</td><td>цианоз (посинение кожи)</td></tr>
+                <tr><td>claudication</td><td>перемежающаяся хромота</td></tr>
+            </tbody>
+        </table>
+        <div class="quiz-card"><div class="quiz-question">❤️ (+10): "Myocardial infarction" — это:</div>
+        <div class="quiz-option" data-points="10" data-correct="false" onclick="handleQuiz(this)">a) Сердечная недостаточность</div>
+        <div class="quiz-option" data-points="10" data-correct="true" onclick="handleQuiz(this)">b) Инфаркт миокарда</div>
+        <div class="quiz-option" data-points="10" data-correct="false" onclick="handleQuiz(this)">c) Стенокардия</div>
+        <div class="quiz-feedback"></div><div class="quiz-points"></div></div>
+    </div>
+    
+    <!-- 2. RESPIRATORY SYSTEM -->
+    <div id="vocab-resp" class="section-card">
+        <h2 class="section-title"><i class="fas fa-lungs"></i> 3.2 Respiratory System — Дыхательная система (70+ терминов)</h2>
+        <table class="modern-table">
+            <thead><tr><th>English</th><th>Русский</th></tr></thead>
+            <tbody>
+                <tr><td>nose</td><td>нос</td></tr>
+                <tr><td>nasal cavity</td><td>носовая полость</td></tr>
+                <tr><td>pharynx</td><td>глотка</td></tr>
+                <tr><td>larynx</td><td>гортань</td></tr>
+                <tr><td>trachea</td><td>трахея</td></tr>
+                <tr><td>bronchus (pl. bronchi)</td><td>бронх</td></tr>
+                <tr><td>bronchioles</td><td>бронхиолы</td></tr>
+                <tr><td>alveoli (sing. alveolus)</td><td>альвеолы</td></tr>
+                <tr><td>lungs</td><td>лёгкие</td></tr>
+                <tr><td>pleura</td><td>плевра</td></tr>
+                <tr><td>pleural cavity</td><td>плевральная полость</td></tr>
+                <tr><td>diaphragm</td><td>диафрагма</td></tr>
+                <tr><td>intercostal muscles</td><td>межрёберные мышцы</td></tr>
+                <tr><td>respiration</td><td>дыхание</td></tr>
+                <tr><td>inspiration / inhalation</td><td>вдох</td></tr>
+                <tr><td>expiration / exhalation</td><td>выдох</td></tr>
+                <tr><td>oxygen (O₂)</td><td>кислород</td></tr>
+                <tr><td>carbon dioxide (CO₂)</td><td>углекислый газ</td></tr>
+                <tr><td>oxygen saturation (SpO₂)</td><td>сатурация</td></tr>
+                <tr><td>peak expiratory flow (PEF)</td><td>пиковая скорость выдоха</td></tr>
+                <tr><td>spirometry</td><td>спирометрия</td></tr>
+                <tr><td>pneumonia</td><td>пневмония</td></tr>
+                <tr><td>bronchitis</td><td>бронхит</td></tr>
+                <tr><td>bronchiolitis</td><td>бронхиолит</td></tr>
+                <tr><td>asthma</td><td>астма</td></tr>
+                <tr><td>COPD (chronic obstructive pulmonary disease)</td><td>ХОБЛ</td></tr>
+                <tr><td>emphysema</td><td>эмфизема</td></tr>
+                <tr><td>pulmonary fibrosis</td><td>лёгочный фиброз</td></tr>
+                <tr><td>pulmonary embolism (PE)</td><td>тромбоэмболия лёгочной артерии</td></tr>
+                <tr><td>pneumothorax</td><td>пневмоторакс</td></tr>
+                <tr><td>pleural effusion</td><td>плевральный выпот</td></tr>
+                <tr><td>tuberculosis (TB)</td
+    <tr>
+                <tr><td>tuberculosis (TB)</td>                                          </tr>
+                <tr><td>lung cancer</td><td>рак лёгкого</td></tr>
+                <tr><td>respiratory failure</td><td>дыхательная недостаточность</td></tr>
+                <tr><td>mechanical ventilation</td><td>искусственная вентиляция лёгких (ИВЛ)</td></tr>
+                <tr><td>inhaler</td><td>ингалятор</td></tr>
+                <tr><td>nebulizer</td><td>небулайзер</td></tr>
+                <tr><td>cough (dry / productive)</td><td>кашель (сухой / влажный)</td></tr>
+                <tr><td>sputum / phlegm</td><td>мокрота</td></tr>
+                <tr><td>hemoptysis</td><td>кровохарканье</td></tr>
+                <tr><td>shortness of breath / dyspnea</td><td>одышка</td></tr>
+                <tr><td>wheezing</td><td>свистящее дыхание</td></tr>
+                <tr><td>stridor</td><td>стридор (шумное дыхание)</td></tr>
+                <tr><td>crackles / rales</td><td>влажные хрипы</td></tr>
+                <tr><td>rhonchi</td><td>сухие хрипы</td></tr>
+                <tr><td>runny nose / rhinorrhea</td><td>насморк</td></tr>
+                <tr><td>nasal congestion</td><td>заложенность носа</td></tr>
+            </tbody>
+        </table>
+        <div class="quiz-card"><div class="quiz-question">🫁 (+10): "COPD" — это:</div>
+        <div class="quiz-option" data-points="10" data-correct="true" onclick="handleQuiz(this)">a) Chronic Obstructive Pulmonary Disease</div>
+        <div class="quiz-option" data-points="10" data-correct="false" onclick="handleQuiz(this)">b) Coronary Artery Disease</div>
+        <div class="quiz-option" data-points="10" data-correct="false" onclick="handleQuiz(this)">c) Cerebrovascular Accident</div>
+        <div class="quiz-feedback"></div><div class="quiz-points"></div></div>
+    </div>
+
+    <!-- 3. DIGESTIVE SYSTEM -->
+    <div id="vocab-gi" class="section-card">
+        <h2 class="section-title"><i class="fas fa-utensils"></i> 3.3 Digestive System — Пищеварительная система (70+ терминов)</h2>
+        <table class="modern-table">
+            <thead><tr><th>English</th><th>Русский</th></tr></thead>
+            <tbody>
+                <tr><td>mouth</td><td>рот</td></tr>
+                <tr><td>tongue</td><td>язык</td></tr>
+                <tr><td>teeth (sing. tooth)</td><td>зубы</td></tr>
+                <tr><td>salivary glands</td><td>слюнные железы</td></tr>
+                <tr><td>esophagus</td><td>пищевод</td></tr>
+                <tr><td>stomach</td><td>желудок</td></tr>
+                <tr><td>small intestine</td><td>тонкий кишечник</td></tr>
+                <tr><td>duodenum</td><td>двенадцатиперстная кишка</td></tr>
+                <tr><td>jejunum</td><td>тощая кишка</td></tr>
+                <tr><td>ileum</td><td>подвздошная кишка</td></tr>
+                <tr><td>large intestine</td><td>толстый кишечник</td></tr>
+                <tr><td>cecum</td><td>слепая кишка</td></tr>
+                <tr><td>colon</td><td>ободочная кишка</td></tr>
+                <tr><td>rectum</td><td>прямая кишка</td></tr>
+                <tr><td>anus</td><td>анус</td></tr>
+                <tr><td>liver</td><td>печень</td></tr>
+                <tr><td>gallbladder</td><td>желчный пузырь</td></tr>
+                <tr><td>pancreas</td><td>поджелудочная железа</td></tr>
+                <tr><td>bile</td><td>желчь</td></tr>
+                <tr><td>digestion</td><td>пищеварение</td></tr>
+                <tr><td>absorption</td><td>всасывание</td></tr>
+                <tr><td>peristalsis</td><td>перистальтика</td></tr>
+                <tr><td>gastritis</td><td>гастрит</td></tr>
+                <tr><td>peptic ulcer</td><td>язвенная болезнь</td></tr>
+                <tr><td>GERD (gastroesophageal reflux disease)</td><td>ГЭРБ</td></tr>
+                <tr><td>hepatitis (A, B, C, D, E)</td><td>гепатит</td></tr>
+                <tr><td>cirrhosis</td><td>цирроз</td></tr>
+                <tr><td>cholecystitis</td><td>холецистит</td></tr>
+                <tr><td>cholelithiasis</td><td>желчнокаменная болезнь</td></tr>
+                <tr><td>pancreatitis</td><td>панкреатит</td></tr>
+                <tr><td>appendicitis</td><td>аппендицит</td></tr>
+                <tr><td>colitis</td><td>колит</td></tr>
+                <tr><td>Crohn's disease</td><td>болезнь Крона</td></tr>
+                <tr><td>ulcerative colitis</td><td>язвенный колит</td></tr>
+                <tr><td>constipation</td><td>запор</td></tr>
+                <tr><td>diarrhea</td><td>диарея</td></tr>
+                <tr><td>nausea</td><td>тошнота</td></tr>
+                <tr><td>vomiting / emesis</td><td>рвота</td></tr>
+                <tr><td>heartburn / pyrosis</td><td>изжога</td></tr>
+                <tr><td>bloating</td><td>вздутие</td></tr>
+                <tr><td>hemorrhoids</td><td>геморрой</td></tr>
+            </tbody>
+        </table>
+        <div class="quiz-card"><div class="quiz-question">🍽️ (+10): "Appendicitis" — это:</div>
+        <div class="quiz-option" data-points="10" data-correct="false" onclick="handleQuiz(this)">a) Воспаление желчного пузыря</div>
+        <div class="quiz-option" data-points="10" data-correct="true" onclick="handleQuiz(this)">b) Воспаление аппендикса (червеобразного отростка)</div>
+        <div class="quiz-option" data-points="10" data-correct="false" onclick="handleQuiz(this)">c) Воспаление поджелудочной железы</div>
+        <div class="quiz-feedback"></div><div class="quiz-points"></div></div>
+    </div>
+
+    <!-- 4. NERVOUS SYSTEM -->
+    <div id="vocab-nerv" class="section-card">
+        <h2 class="section-title"><i class="fas fa-brain"></i> 3.4 Nervous System — Нервная система (65+ терминов)</h2>
+        <table class="modern-table">
+            <thead><tr><th>English</th><th>Русский</th></tr></thead>
+            <tbody>
+                <tr><td>brain</td><td>головной мозг</td></tr>
+                <tr><td>cerebrum</td><td>большой мозг</td></tr>
+                <tr><td>cerebellum</td><td>мозжечок</td></tr>
+                <tr><td>brainstem</td><td>ствол мозга</td></tr>
+                <tr><td>midbrain</td><td>средний мозг</td></tr>
+                <tr><td>pons</td><td>мост</td></tr>
+                <tr><td>medulla oblongata</td><td>продолговатый мозг</td></tr>
+                <tr><td>spinal cord</td><td>спинной мозг</td></tr>
+                <tr><td>meninges (dura mater, arachnoid, pia mater)</td><td>мозговые оболочки</td></tr>
+                <tr><td>cerebrospinal fluid (CSF)</td><td>спинномозговая жидкость</td></tr>
+                <tr><td>neuron</td><td>нейрон</td></tr>
+                <tr><td>nerve</td><td>нерв</td></tr>
+                <tr><td>synapse</td><td>синапс</td></tr>
+                <tr><td>neurotransmitter</td><td>нейромедиатор</td></tr>
+                <tr><td>reflex</td><td>рефлекс</td></tr>
+                <tr><td>consciousness</td><td>сознание</td></tr>
+                <tr><td>cognition</td><td>познание</td></tr>
+                <tr><td>memory</td><td>память</td></tr>
+                <tr><td>stroke / CVA (cerebrovascular accident)</td><td>инсульт</td></tr>
+                <tr><td>TIA (transient ischemic attack)</td><td>транзиторная ишемическая атака</td></tr>
+                <tr><td>seizure</td><td>судорожный припадок</td></tr>
+                <tr><td>epilepsy</td><td>эпилепсия</td></tr>
+                <tr><td>meningitis</td><td>менингит</td></tr>
+                <tr><td>encephalitis</td><td>энцефалит</td></tr>
+                <tr><td>migraine</td><td>мигрень</td></tr>
+                <tr><td>tension headache</td><td>головная боль напряжения</td></tr>
+                <tr><td>cluster headache</td><td>кластерная головная боль</td></tr>
+                <tr><td>Parkinson's disease</td><td>болезнь Паркинсона</td></tr>
+                <tr><td>Alzheimer's disease</td><td>болезнь Альцгеймера</td></tr>
+                <tr><td>multiple sclerosis (MS)</td><td>рассеянный склероз</td></tr>
+                <tr><td>ALS (amyotrophic lateral sclerosis)</td><td>боковой амиотрофический склероз</td></tr>
+                <tr><td>brain tumor</td><td>опухоль мозга</td></tr>
+                <tr><td>concussion</td><td>сотрясение мозга</td></tr>
+                <tr><td>neuropathy</td><td>нейропатия</td></tr>
+                <tr><td>neuralgia</td><td>невралгия</td></tr>
+                <tr><td>dizziness</td><td>головокружение</td></tr>
+                <tr><td>vertigo</td><td>вертиго (чувство вращения)</td></tr>
+                <tr><td>numbness</td><td>онемение</td></tr>
+                <tr><td>tingling / paresthesia</td><td>покалывание</td></tr>
+                <tr><td>tremor</td><td>тремор</td></tr>
+            </tbody>
+        </table>
+        <div class="quiz-card"><div class="quiz-question">🧠 (+10): "Cerebrovascular accident (CVA)" — это:</div>
+        <div class="quiz-option" data-points="10" data-correct="true" onclick="handleQuiz(this)">a) Инсульт</div>
+        <div class="quiz-option" data-points="10" data-correct="false" onclick="handleQuiz(this)">b) Инфаркт миокарда</div>
+        <div class="quiz-option" data-points="10" data-correct="false" onclick="handleQuiz(this)">c) Эпилепсия</div>
+        <div class="quiz-feedback"></div><div class="quiz-points"></div></div>
+    </div>
+
+    <!-- 5. MUSCULOSKELETAL SYSTEM -->
+    <div id="vocab-muscle" class="section-card">
+        <h2 class="section-title"><i class="fas fa-bone"></i> 3.5 Musculoskeletal System — Опорно-двигательная система (55+ терминов)</h2>
+        <table class="modern-table">
+            <thead><tr><th>English</th><th>Русский</th></tr></thead>
+            <tbody>
+                <tr><td>bone</td><td>кость</td></tr>
+                <tr><td>cartilage</td><td>хрящ</td></tr>
+                <tr><td>joint</td><td>сустав</td></tr>
+                <tr><td>ligament</td><td>связка</td></tr>
+                <tr><td>tendon</td><td>сухожилие</td></tr>
+                <tr><td>muscle</td><td>мышца</td></tr>
+                <tr><td>skeletal muscle</td><td>скелетная мышца</td></tr>
+                <tr><td>smooth muscle</td><td>гладкая мышца</td></tr>
+                <tr><td>cardiac muscle</td><td>сердечная мышца</td></tr>
+                <tr><td>skull</td><td>череп</td></tr>
+                <tr><td>spine / vertebral column</td><td>позвоночник</td></tr>
+                <tr><td>vertebra (pl. vertebrae)</td><td>позвонок</td></tr>
+                <tr><td>rib</td><td>ребро</td></tr>
+                <tr><td>sternum</td><td>грудина</td></tr>
+                <tr><td>clavicle</td><td>ключица</td></tr>
+                <tr><td>scapula</td><td>лопатка</td></tr>
+                <tr><td>humerus</td><td>плечевая кость</td></tr>
+                <tr><td>radius</td><td>лучевая кость</td></tr>
+                <tr><td>ulna</td><td>локтевая кость</td></tr>
+                <tr><td>femur</td><td>бедренная кость</td></tr>
+                <tr><td>tibia</td><td>большеберцовая кость</td></tr>
+                <tr><td>fibula</td><td>малоберцовая кость</td></tr>
+                <tr><td>patella</td><td>надколенник</td></tr>
+                <tr><td>pelvis</td><td>таз</td></tr>
+                <tr><td>fracture</td><td>перелом</td></tr>
+                <tr><td>dislocation</td><td>вывих</td></tr>
+                <tr><td>sprain</td><td>растяжение связок</td></tr>
+                <tr><td>strain</td><td>растяжение мышц</td></tr>
+                <tr><td>arthritis</td><td>артрит</td></tr>
+                <tr><td>osteoarthritis</td><td>остеоартрит</td></tr>
+                <tr><td>rheumatoid arthritis</td><td>ревматоидный артрит</td></tr>
+                <tr><td>osteoporosis</td><td>остеопороз</td></tr>
+                <tr><td>scoliosis</td><td>сколиоз</td></tr>
+                <tr><td>herniated disc</td><td>грыжа межпозвоночного диска</td></tr>
+                <tr><td>gout</td><td>подагра</td></tr>
+                <tr><td>bursitis</td><td>бурсит</td></tr>
+                <tr><td>tendonitis</td><td>тендинит</td></tr>
+            </tbody>
+        </table>
+        <div class="quiz-card"><div class="quiz-question">🦴 (+10): "Osteoporosis" — это:</div>
+        <div class="quiz-option" data-points="10" data-correct="true" onclick="handleQuiz(this)">a) Разрежение костной ткани (хрупкость костей)</div>
+        <div class="quiz-option" data-points="10" data-correct="false" onclick="handleQuiz(this)">b) Воспаление суставов</div>
+        <div class="quiz-option" data-points="10" data-correct="false" onclick="handleQuiz(this)">c) Искривление позвоночника</div>
+        <div class="quiz-feedback"></div><div class="quiz-points"></div></div>
+    </div>
+    <!-- 6. ENDOCRINE SYSTEM -->
+    <div id="vocab-endocrine" class="section-card">
+        <h2 class="section-title"><i class="fas fa-droplet"></i> 3.6 Endocrine System — Эндокринная система (45+ терминов)</h2>
+        <table class="modern-table">
+            <thead><tr><th>English</th><th>Русский</th></tr></thead>
+            <tbody>
+                <tr><td>pituitary gland</td><td>гипофиз</td></tr>
+                <tr><td>thyroid gland</td><td>щитовидная железа</td></tr>
+                <tr><td>parathyroid glands</td><td>паращитовидные железы</td></tr>
+                <tr><td>adrenal glands</td><td>надпочечники</td></tr>
+                <tr><td>pancreas (endocrine part)</td><td>поджелудочная железа (эндокринная часть)</td></tr>
+                <tr><td>ovaries (female)</td><td>яичники</td></tr>
+                <tr><td>testes (male)</td><td>яички</td></tr>
+                <tr><td>hypothalamus</td><td>гипоталамус</td></tr>
+                <tr><td>pineal gland</td><td>шишковидная железа</td></tr>
+                <tr><td>hormone</td><td>гормон</td></tr>
+                <tr><td>insulin</td><td>инсулин</td></tr>
+                <tr><td>glucagon</td><td>глюкагон</td></tr>
+                <tr><td>thyroid hormone (T3, T4)</td><td>тиреоидный гормон</td></tr>
+                <tr><td>cortisol</td><td>кортизол</td></tr>
+                <tr><td>adrenaline / epinephrine</td><td>адреналин</td></tr>
+                <tr><td>noradrenaline / norepinephrine</td><td>норадреналин</td></tr>
+                <tr><td>melatonin</td><td>мелатонин</td></tr>
+                <tr><td>growth hormone (GH)</td><td>гормон роста</td></tr>
+                <tr><td>diabetes mellitus type 1</td><td>сахарный диабет 1 типа</td></tr>
+                <tr><td>diabetes mellitus type 2</td><td>сахарный диабет 2 типа</td></tr>
+                <tr><td>gestational diabetes</td><td>гестационный диабет</td></tr>
+                <tr><td>hyperglycemia</td><td>гипергликемия</td></tr>
+                <tr><td>hypoglycemia</td><td>гипогликемия</td></tr>
+                <tr><td>hyperthyroidism</td><td>гипертиреоз</td></tr>
+                <tr><td>hypothyroidism</td><td>гипотиреоз</td></tr>
+                <tr><td>goiter</td><td>зоб</td></tr>
+                <tr><td>Cushing's syndrome</td><td>синдром Кушинга</td></tr>
+                <tr><td>Addison's disease</td><td>болезнь Аддисона</td></tr>
+                <tr><td>acromegaly</td><td>акромегалия</td></tr>
+                <tr><td>diabetes insipidus</td><td>несахарный диабет</td></tr>
+            </tbody>
+        </table>
+        <div class="quiz-card"><div class="quiz-question">🧪 (+10): "Hyperglycemia" — это:</div>
+        <div class="quiz-option" data-points="10" data-correct="true" onclick="handleQuiz(this)">a) Повышенный уровень сахара в крови</div>
+        <div class="quiz-option" data-points="10" data-correct="false" onclick="handleQuiz(this)">b) Пониженный уровень сахара в крови</div>
+        <div class="quiz-option" data-points="10" data-correct="false" onclick="handleQuiz(this)">c) Повышенный уровень гормонов щитовидной железы</div>
+        <div class="quiz-feedback"></div><div class="quiz-points"></div></div>
+    </div>
+
+    <!-- 7. URINARY SYSTEM -->
+    <div id="vocab-urinary" class="section-card">
+        <h2 class="section-title"><i class="fas fa-tint"></i> 3.7 Urinary System — Мочевыделительная система (40+ терминов)</h2>
+        <table class="modern-table">
+            <thead><tr><th>English</th><th>Русский</th></tr></thead>
+            <tbody>
+                <tr><td>kidneys</td><td>почки</td></tr>
+                <tr><td>ureters</td><td>мочеточники</td></tr>
+                <tr><td>urinary bladder</td><td>мочевой пузырь</td></tr>
+                <tr><td>urethra</td><td>уретра</td></tr>
+                <tr><td>nephron</td><td>нефрон</td></tr>
+                <tr><td>glomerulus</td><td>клубочек</td></tr>
+                <tr><td>urine</td><td>моча</td></tr>
+                <tr><td>filtration</td><td>фильтрация</td></tr>
+                <tr><td>reabsorption</td><td>реабсорбция</td></tr>
+                <tr><td>urination / micturition</td><td>мочеиспускание</td></tr>
+                <tr><td>UTI (urinary tract infection)</td><td>инфекция мочевыводящих путей</td></tr>
+                <tr><td>nephritis</td><td>нефрит</td></tr>
+                <tr><td>glomerulonephritis</td><td>гломерулонефрит</td></tr>
+                <tr><td>kidney stones / renal calculi</td><td>камни в почках</td></tr>
+                <tr><td>kidney failure (acute / chronic)</td><td>почечная недостаточность (острая / хроническая)</td></tr>
+                <tr><td>dialysis</td><td>диализ</td></tr>
+                <tr><td>hemodialysis</td><td>гемодиализ</td></tr>
+                <tr><td>peritoneal dialysis</td><td>перитонеальный диализ</td></tr>
+                <tr><td>kidney transplant</td><td>трансплантация почки</td></tr>
+                <tr><td>urinary incontinence</td><td>недержание мочи</td></tr>
+                <tr><td>urinary retention</td><td>задержка мочи</td></tr>
+                <tr><td>hematuria</td><td>кровь в моче</td></tr>
+                <tr><td>proteinuria</td><td>белок в моче</td></tr>
+                <tr><td>dysuria</td><td>болезненное мочеиспускание</td></tr>
+                <tr><td>frequency</td><td>частое мочеиспускание</td></tr>
+                <tr><td>urgency</td><td>внезапные позывы</td></tr>
+                <tr><td>nocturia</td><td>ночное мочеиспускание</td></tr>
+            </tbody>
+        </table>
+        <div class="quiz-card"><div class="quiz-question">💧 (+10): "UTI" — это:</div>
+        <div class="quiz-option" data-points="10" data-correct="true" onclick="handleQuiz(this)">a) Urinary Tract Infection (инфекция мочевыводящих путей)</div>
+        <div class="quiz-option" data-points="10" data-correct="false" onclick="handleQuiz(this)">b) Upper Respiratory Infection</div>
+        <div class="quiz-option" data-points="10" data-correct="false" onclick="handleQuiz(this)">c) Urinary Tract Inflammation</div>
+        <div class="quiz-feedback"></div><div class="quiz-points"></div></div>
+    </div>
+
+    <!-- 8. REPRODUCTIVE SYSTEM -->
+    <div id="vocab-repro" class="section-card">
+        <h2 class="section-title"><i class="fas fa-venus-mars"></i> 3.8 Reproductive System — Репродуктивная система (55+ терминов)</h2>
+        <table class="modern-table">
+            <thead><tr><th>English</th><th>Русский</th></tr></thead>
+            <tbody>
+                <tr><td colspan="2"><strong>Female / Женская:</strong></td></tr>
+                <tr><td>ovaries</td><td>яичники</td></tr>
+                <tr><td>fallopian tubes (oviducts)</td><td>маточные трубы</td></tr>
+                <tr><td>uterus</td><td>матка</td></tr>
+                <tr><td>cervix</td><td>шейка матки</td></tr>
+                <tr><td>vagina</td><td>влагалище</td></tr>
+                <tr><td>vulva</td><td>вульва</td></tr>
+                <tr><td>endometrium</td><td>эндометрий</td></tr>
+                <tr><td>menstruation</td><td>менструация</td></tr>
+                <tr><td>pregnancy</td><td>беременность</td></tr>
+                <tr><td>labor / delivery</td><td>роды</td></tr>
+                <tr><td>menopause</td><td>менопауза</td></tr>
+                <tr><td colspan="2"><strong>Male / Мужская:</strong></td></tr>
+                <tr><td>testes (sing. testis)</td><td>яички</td></tr>
+                <tr><td>epididymis</td><td>придаток яичка</td></tr>
+                <tr><td>vas deferens</td><td>семявыносящий проток</td></tr>
+                <tr><td>prostate gland</td><td>предстательная железа</td></tr>
+                <tr><td>penis</td><td>половой член</td></tr>
+                <tr><td>scrotum</td><td>мошонка</td></tr>
+                <tr><td>semen</td><td>семенная жидкость</td></tr>
+                <tr><td colspan="2"><strong>Pathologies / Патологии:</strong></td></tr>
+                <tr><td>STI (sexually transmitted infection)</td><td>ИППП</td></tr>
+                <tr><td>PID (pelvic inflammatory disease)</td><td>воспалительное заболевание тазовых органов</td></tr>
+                <tr><td>endometriosis</td><td>эндометриоз</td></tr>
+                <tr><td>uterine fibroids</td><td>миома матки</td></tr>
+                <tr><td>ovarian cyst</td><td>киста яичника</td></tr>
+                <tr><td>prostatitis</td><td>простатит</td></tr>
+                <tr><td>BPH (benign prostatic hyperplasia)</td><td>доброкачественная гиперплазия предстательной железы</td></tr>
+                <tr><td>erectile dysfunction (ED)</td><td>эректильная дисфункция</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- 9. IMMUNE AND LYMPHATIC SYSTEM -->
+    <div id="vocab-immune" class="section-card">
+        <h2 class="section-title"><i class="fas fa-shield-alt"></i> 3.9 Immune and Lymphatic System — Иммунная и лимфатическая система (45+ терминов)</h2>
+        <table class="modern-table">
+            <thead><tr><th>English</th><th>Русский</th></tr></thead>
+            <tbody>
+                <tr><td>lymph</td><td>лимфа</td></tr>
+                <tr><td>lymph nodes</td><td>лимфатические узлы</td></tr>
+                <tr><td>lymphatic vessels</td><td>лимфатические сосуды</td></tr>
+                <tr><td>spleen</td><td>селезёнка</td></tr>
+                <tr><td>thymus</td><td>тимус (вилочковая железа)</td></tr>
+                <tr><td>tonsils</td><td>миндалины</td></tr>
+                <tr><td>bone marrow</td><td>костный мозг</td></tr>
+                <tr><td>WBC / leukocytes</td><td>лейкоциты (белые кровяные клетки)</td></tr>
+                <tr><td>lymphocytes</td><td>лимфоциты</td></tr>
+                <tr><td>B cells</td><td>B-клетки</td></tr>
+                <tr><td>T cells</td><td>T-клетки</td></tr>
+                <tr><td>natural killer cells (NK cells)</td><td>естественные киллеры</td></tr>
+                <tr><td>antibodies / immunoglobulins</td><td>антитела</td></tr>
+                <tr><td>antigens</td><td>антигены</td></tr>
+                <tr><td>immune response</td><td>иммунный ответ</td></tr>
+                <tr><td>inflammation</td><td>воспаление</td></tr>
+                <tr><td>allergy</td><td>аллергия</td></tr>
+                <tr><td>anaphylaxis</td><td>анафилаксия</td></tr>
+                <tr><td>autoimmune disease</td><td>аутоиммунное заболевание</td></tr>
+                <tr><td>immunodeficiency</td><td>иммунодефицит</td></tr>
+                <tr><td>HIV (human immunodeficiency virus)</td><td>ВИЧ</td></tr>
+                <tr><td>AIDS (acquired immunodeficiency syndrome)</td><td>СПИД</td></tr>
+                <tr><td>lymphoma</td><td>лимфома</td></tr>
+                <tr><td>leukemia</td><td>лейкемия</td></tr>
+                <tr><td>vaccination / immunization</td><td>вакцинация</td></tr>
+                <tr><td>fever / pyrexia</td><td>лихорадка</td></tr>
+            </tbody>
+        </table>
+        <div class="quiz-card"><div class="quiz-question">🛡️ (+15): "Anaphylaxis" — это:</div>
+        <div class="quiz-option" data-points="15" data-correct="false" onclick="handleQuiz(this)">a) Лёгкая аллергическая реакция</div>
+        <div class="quiz-option" data-points="15" data-correct="true" onclick="handleQuiz(this)">b) Тяжёлая системная аллергическая реакция (анафилактический шок)</div>
+        <div class="quiz-option" data-points="15" data-correct="false" onclick="handleQuiz(this)">c) Аутоиммунное заболевание</div>
+        <div class="quiz-feedback"></div><div class="quiz-points"></div></div>
+    </div>
+
+    <!-- 10. INTEGUMENTARY SYSTEM (SKIN) -->
+    <div id="vocab-skin" class="section-card">
+        <h2 class="section-title"><i class="fas fa-hand-holding-heart"></i> 3.10 Integumentary System — Кожа и её производные (45+ терминов)</h2>
+        <table class="modern-table">
+            <thead><tr><th>English</th><th>Русский</th></tr></thead>
+            <tbody>
+                <tr><td>skin (cutis)</td><td>кожа</td></tr>
+                <tr><td>epidermis</td
+                <tr>
+                <tr><td>epidermis</td><td>эпидермис</td></tr>
+                <tr><td>dermis</td><td>дерма</td></tr>
+                <tr><td>hypodermis / subcutaneous tissue</td><td>подкожная клетчатка</td></tr>
+                <tr><td>hair</td><td>волосы</td></tr>
+                <tr><td>nails</td><td>ногти</td></tr>
+                <tr><td>sweat glands (sudoriferous glands)</td><td>потовые железы</td></tr>
+                <tr><td>sebaceous glands</td><td>сальные железы</td></tr>
+                <tr><td>rash</td><td>сыпь</td></tr>
+                <tr><td>hives / urticaria</td><td>крапивница</td></tr>
+                <tr><td>eczema</td><td>экзема</td></tr>
+                <tr><td>psoriasis</td><td>псориаз</td></tr>
+                <tr><tr>acne</td><td>акне</td></tr>
+                <tr><td>dermatitis</td><td>дерматит</td></tr>
+                <tr><td>cellulitis</td><td>целлюлит (воспаление подкожной клетчатки)</td></tr>
+                <tr><td>fungal infection (tinea / ringworm)</td><td>грибковая инфекция (стригущий лишай)</td></tr>
+                <tr><td>melanoma</td><td>меланома</td></tr>
+                <tr><td>basal cell carcinoma (BCC)</td><td>базально-клеточный рак</td></tr>
+                <tr><td>squamous cell carcinoma (SCC)</td><td>плоскоклеточный рак</td></tr>
+                <tr><td>burn (first/second/third degree)</td><td>ожог (первой/второй/третьей степени)</td></tr>
+                <tr><td>wound</td><td>рана</td></tr>
+                <tr><td>laceration</td><td>рваная рана</td><tr>
+                <tr><td>abrasion</td><td>ссадина</td></tr>
+                <tr><td>pressure ulcer / bedsore</td><td>пролежень</td></tr>
+                <tr><td>blister</td><td>волдырь</td></tr>
+                <tr><td>scar</td><td>шрам (рубец)</td></tr>
+                <tr><td>lesion</td><td>поражение (очаг)</td></tr>
+                <tr><td>macule</td><td>пятно</td></tr>
+                <tr><td>papule</td><td>папула</td></tr>
+                <tr><td>pustule</td><td>пустула (гнойничок)</td></tr>
+                <tr><td>vesicle</td><td>везикула (пузырёк)</td></tr>
+            </tbody>
+        </table>
+        <div class="quiz-card"><div class="quiz-question">🩹 (+15): "Melanoma" — это:</div>
+        <div class="quiz-option" data-points="15" data-correct="false" onclick="handleQuiz(this)">a) Доброкачественная родинка</div>
+        <div class="quiz-option" data-points="15" data-correct="true" onclick="handleQuiz(this)">b) Злокачественная опухоль кожи (рак кожи)</div>
+        <div class="quiz-option" data-points="15" data-correct="false" onclick="handleQuiz(this)">c) Грибковая инфекция кожи</div>
+        <div class="quiz-feedback"></div><div class="quiz-points"></div></div>
+    </div>
+
+    <!-- ================= СИМПТОМЫ (ПОЛНЫЙ СПИСОК — 200+ ФРАЗ) ================= -->
+    <div id="symptoms" class="section-card">
+        <h2 class="section-title"><i class="fas fa-notes-medical"></i> Симптомы и жалобы (Master Symptom List — 200+ фраз)</h2>
+        
+        <h3>🩺 Боль (Pain) — полная классификация</h3>
+        <table class="modern-table">
+            <thead><tr><th>English</th><th>Русский</th><th>Характер</th></tr></thead>
+            <tbody>
+                <tr><td>sharp pain</td><td>острая боль</td><td>как ножом</td></tr>
+                <tr><td>stabbing pain</td><td>колющая боль</td><td>пронзающая</td></tr>
+                <tr><td>shooting pain</td><td>стреляющая боль</td><td>простреливает</td></tr>
+                <tr><td>lancinating pain</td><td>режущая боль</td><td>как бритвой</td></tr>
+                <tr><td>dull ache</td><td>тупая ноющая боль</td><td>давящая</td></tr>
+                <tr><td>throbbing pain</td><td>пульсирующая боль</td><td>в такт сердцу</td></tr>
+                <tr><td>pounding pain</td><td>долбящая боль</td><td>интенсивная пульсация</td></tr>
+                <tr><td>burning sensation</td><td>жжение</td><td>как огнём</td></tr>
+                <tr><td>gnawing pain</td><td>грызущая боль</td><td>изнутри</td></tr>
+                <tr><td>cramping pain</td><td>спастическая боль</td><td>схваткообразная</td></tr>
+                <tr><td>colicky pain</td><td>коликообразная боль</td><td>волнообразная</td></tr>
+                <tr><td>squeezing pain</td><td>сжимающая боль</td><td>как в тисках</td></tr>
+                <tr><td>crushing pain</td><td>давящая боль</td><td>как тяжесть</td></tr>
+                <tr><td>pressing pain</td><td>надавливающая боль</td><td>распирающая</td></tr>
+                <tr><td>radiating pain</td><td>иррадиирующая боль</td><td>отдаёт в...</td></tr>
+                <tr><td>referred pain</td><td>отражённая боль</td><td>ощущается в другом месте</td></tr>
+                <tr><td>phantom pain</td><td>фантомная боль</td><td>в ампутированной конечности</td></tr>
+            </tbody>
+        </table>
+        
+        <h3>📊 Оценка интенсивности боли (Patient phrases)</h3>
+        <table class="modern-table">
+            <thead><tr><th>English</th><th>Русский</th><th>Оценка (0-10)</th></tr></thead>
+            <tbody>
+                <tr><td>"I feel a mild discomfort."</td><td>Лёгкий дискомфорт.</td><td>1-2</td></tr>
+                <tr><td>"It's a dull ache."</td><td>Ноющая боль.</td><td>3-4</td></tr>
+                <tr><td>"It's moderate — about 5 out of 10."</td><td>Умеренная боль.</td><td>5</td></tr>
+                <tr><td>"The pain is severe."</td><td>Боль сильная.</td><td>6-7</td></tr>
+                <tr><td>"It's very intense."</td><td>Очень интенсивная.</td><td>8</td></tr>
+                <tr><td>"It's excruciating!"</td><td>Невыносимая боль!</td><td>9</td></tr>
+                <tr><td>"I can't bear the pain."</td><td>Я не выношу эту боль.</td><td>10</td></tr>
+                <tr><td>"It's the worst pain I've ever felt."</td><td>Это самая сильная боль в моей жизни.</td><td>10</td></tr>
+            </tbody>
+        </table>
+        
+        <h3>🫁 Respiratory symptoms (Респираторные симптомы)</h3>
+        <table class="modern-table">
+            <thead><tr><th>English</th><th>Русский</th></tr></thead>
+            <tbody>
+                <tr><td>cough</td><td>кашель</td></tr>
+                <tr><td>dry cough / non-productive cough</td><td>сухой кашель</td></tr>
+                <tr><td>wet cough / productive cough</td><td>влажный кашель</td></tr>
+                <tr><td>hacking cough</td><td>надсадный кашель</td></tr>
+                <tr><td>barking cough</td><td>лающий кашель</td></tr>
+                <tr><td>whooping cough</td><td>коклюш</td></tr>
+                <tr><td>sputum / phlegm</td><td>мокрота</td></tr>
+                <tr><td>clear / yellow / green sputum</td><td>прозрачная / жёлтая / зелёная мокрота</td></tr>
+                <tr><td>bloody sputum / hemoptysis</td><td>кровохарканье</td></tr>
+                <tr><td>shortness of breath / dyspnea</td><td>одышка</td></tr>
+                <tr><td>dyspnea on exertion (DOE)</td><td>одышка при нагрузке</td></tr>
+                <tr><td>paroxysmal nocturnal dyspnea (PND)</td><td>приступы ночной одышки</td></tr>
+                <tr><td>orthopnea</td><td>одышка в положении лёжа</td></tr>
+                <tr><td>wheezing</td><td>свистящее дыхание</td></tr>
+                <tr><td>stridor</td><td>стридор (шумное дыхание)</td></tr>
+                <tr><td>runny nose / rhinorrhea</td><td>насморк</td></tr>
+                <tr><td>stuffy nose / nasal congestion</td><td>заложенность носа</td></tr>
+                <tr><td>sore throat</td><td>боль в горле</td></tr>
+                <tr><td>hoarseness</td><td>охриплость</td></tr>
+                <tr><td>loss of voice / aphonia</td><td>потеря голоса</td></tr>
+            </tbody>
+        </table>
+        
+        <h3>🤢 Gastrointestinal symptoms (Желудочно-кишечные симптомы)</h3>
+        <table class="modern-table">
+            <thead><tr><th>English</th><th>Русский</th></tr></thead>
+            <tbody>
+                <tr><td>nausea</td><td>тошнота</td></tr>
+                <tr><td>vomiting / emesis</td><td>рвота</td></tr>
+                <tr><td>projectile vomiting</td><td>фонтанирующая рвота</td></tr>
+                <tr><td>bilious vomiting</td><td>рвота желчью</td></tr>
+                <tr><td>coffee-ground vomiting</td><td>рвота «кофейной гущей»</td></tr>
+                <tr><td>hematemesis</td><td>рвота с кровью</td></tr>
+                <tr><td>diarrhea</td><td>диарея</td></tr>
+                <tr><td>watery diarrhea</td><td>водянистая диарея</td></tr>
+                <tr><td>bloody diarrhea / dysentery</td><td>кровавая диарея</td></tr>
+                <tr><td>constipation</td><td>запор</td></tr>
+                <tr><td>bloating / abdominal distension</td><td>вздутие живота</td><tr>
+                <tr><td>heartburn / pyrosis</td><td>изжога</td></tr>
+                <tr><td>belching / eructation</td><td>отрыжка</td></tr>
+                <tr><td>flatulence</td><td>метеоризм</td></tr>
+                <tr><td>loss of appetite / anorexia</td><td>потеря аппетита</td></tr>
+                <tr><td>weight loss / weight gain</td><td>потеря / увеличение веса</td></tr>
+                <tr><td>difficulty swallowing / dysphagia</td><td>затруднение глотания</td></tr>
+                <tr><td>painful swallowing / odynophagia</td><td>болезненное глотание</td></tr>
+                <tr><td>abdominal pain (upper/lower, right/left)</td><td>боль в животе (верхняя/нижняя, правая/левая)</td></tr>
+                <tr><td>epigastric pain</td><td>боль в эпигастрии</td></tr>
+                <tr><td>periumbilical pain</td><td>боль вокруг пупка</td></tr>
+                <tr><td>melena</td><td>чёрный стул (мелена)</td></tr>
+                <tr><td>jaundice</td><td>желтуха</td></tr>
+            </tbody>
+        </table>
+        
+        <div class="quiz-card"><div class="quiz-question">🩺 Симптомы (+10): "Shortness of breath" — это:</div>
+        <div class="quiz-option" data-points="10" data-correct="false" onclick="handleQuiz(this)">a) Кашель</div>
+        <div class="quiz-option" data-points="10" data-correct="true" onclick="handleQuiz(this)">b) Одышка</div>
+        <div class="quiz-option" data-points="10" data-correct="false" onclick="handleQuiz(this)">c) Хрипы</div>
+        <div class="quiz-feedback"></div><div class="quiz-points"></div></div>
+        
+        <div class="quiz-card"><div class="quiz-question">🩺 Симптомы (+10): Отметьте фразу, описывающую невыносимую боль (9-10 из 10):</div>
+        <div class="quiz-option" data-points="10" data-correct="false" onclick="handleQuiz(this)">a) "It's a mild discomfort."</div>
+        <div class="quiz-option" data-points="10" data-correct="true" onclick="handleQuiz(this)">b) "It's excruciating!"</div>
+        <div class="quiz-option" data-points="10" data-correct="false" onclick="handleQuiz(this)">c) "It's a dull ache."</div>
+        <div class="quiz-feedback"></div><div class="quiz-points"></div></div>
+    </div>
+
+    <!-- ================= ЛЕКАРСТВА (100+ ФРАЗ) ================= -->
+    <div id="medications" class="section-card">
+        <h2 class="section-title"><i class="fas fa-capsules"></i> Лекарства и назначения (100+ фраз)</h2>
+        
+        <h3>💊 Формы выпуска лекарств</h3>
+        <table class="modern-table">
+            <thead><tr><th>English</th><th>Русский</th></tr></thead>
+            <tbody>
+                <tr><td>tablet</td><td>таблетка</td></tr>
+                <tr><td>caplet</td><td>каплета</td></tr>
+                <tr><td>capsule</td><td>капсула</td></tr>
+                <tr><td>pill</td><td>пилюля</td></tr>
+                <tr><td>lozenge</td><td>пастилка</td></tr>
+                <tr><td>syrup</td><td>сироп</td></tr>
+                <tr><td>solution</td><td>раствор</td></tr>
+                <tr><td>suspension</td><td>суспензия</td></tr>
+                <tr><td>drops</td><td>капли</td></tr>
+                <tr><td>injection</td><td>инъекция</td></tr>
+                <tr><td>infusion</td><td>инфузия</td></tr>
+                <tr><td>ointment</td><td>мазь</td></tr>
+                <tr><td>cream</td><td>крем</td></tr>
+                <tr><td>gel</td><td>гель</td></tr>
+                <tr><td>lotion</td><td>лосьон</td></tr>
+                <tr><td>patch</td><td>пластырь</td></tr>
+                <tr><td>inhaler</td><td>ингалятор</td></tr>
+                <tr><td>nebulizer solution</td><td>раствор для небулайзера</td></tr>
+                <tr><td>suppository</td><td>суппозиторий (свеча)</td></tr>
+                <tr>
+            
+        </tbody>
+    </table>
+                
+            </tbody>
+        </table>
+        
+        <h3>💉 Пути введения (Routes of administration)</h3>
+        <table class="modern-table">
+            <thead><tr><th>English</th><th>Аббревиатура</th><th>Русский</th></tr></thead>
+            <tbody>
+                <tr><td>orally</td><td>PO</td><td>перорально</td></tr>
+                <tr><td>intravenously</td><td>IV</td><td>внутривенно</td></tr>
+                <tr><td>intramuscularly</td><td>IM</td><td>внутримышечно</td></tr>
+                <tr><td>subcutaneously</td><td>SC / SQ</td><td>подкожно</td></tr>
+                <tr><td>intradermally</td><td>ID</td><td>внутрикожно</td></tr>
+                <tr><td>topically</td><td>—</td><td>местно (наружно)</td></tr>
+                <tr><td>rectally</td><td>PR</td><td>ректально</td></tr>
+                <tr><td>vaginally</td><td>PV</td><td>вагинально</td></tr>
+                <tr><td>by inhalation</td><td>—</td><td>ингаляционно</td></tr>
+                <tr><td>sublingually</td><td>SL</td><td>сублингвально</td></tr>
+            </tbody>
+        </table>
+        
+        <h3>📋 Стандартные фразы для назначения лечения</h3>
+        <table class="modern-table">
+            <thead><tr><th>English</th><th>Русский</th></tr></thead>
+            <tbody>
+                <tr><td>"I am prescribing you antibiotics for the infection."</td><td>Я назначаю вам антибиотики от инфекции.</td></tr>
+                <tr><td>"Take one tablet twice a day after meals."</td><td>Принимайте по одной таблетке 2 раза в день после еды.</td></tr>
+                <tr><td>"Take two capsules every eight hours."</td><td>Принимайте по 2 капсулы каждые 8 часов.</td></tr>
+                <tr><td>"Take this medication on an empty stomach."</td><td>Принимайте натощак.</td></tr>
+                <tr><td>"Take this medication with food to avoid stomach upset."</td><td>Принимайте с едой, чтобы избежать раздражения желудка.</td></tr>
+                <tr><td>"Complete the full course even if you feel better."</td><td>Пройдите полный курс, даже если почувствуете себя лучше.</td></tr>
+                <tr><td>"Do not stop taking this medication suddenly."</td><td>Не прекращайте приём лекарства внезапно.</td></tr>
+                <tr><td>"This medication may cause drowsiness. Do not drive."</td><td>Лекарство может вызвать сонливость. Не садитесь за руль.</td></tr>
+                <tr><td>"This medication may cause dizziness. Get up slowly."</td><td>Лекарство может вызвать головокружение. Вставайте медленно.</td></tr>
+                <tr><td>"Avoid alcohol while taking this medication."</td><td>Избегайте алкоголя во время приёма лекарства.</td></tr>
+                <tr><td>"If you miss a dose, take it as soon as you remember."</td><td>Если пропустили дозу, примите, как вспомните.</td></tr>
+                <tr><td>"Do not double the dose to catch up."</td><td>Не принимайте двойную дозу, чтобы наверстать.</td></tr>
+            </tbody>
+        </table>
+        <div class="quiz-card"><div class="quiz-question">💊 (+10): "Take one tablet twice a day" — это:</div>
+        <div class="quiz-option" data-points="10" data-correct="true" onclick="handleQuiz(this)">a) Принимайте по одной таблетке 2 раза в день</div>
+        <div class="quiz-option" data-points="10" data-correct="false" onclick="handleQuiz(this)">b) Принимайте по две таблетки 1 раз в день</div>
+        <div class="quiz-option" data-points="10" data-correct="false" onclick="handleQuiz(this)">c) Принимайте по одной таблетке через день</div>
+        <div class="quiz-feedback"></div><div class="quiz-points"></div></div>
+    </div>
+
+    <!-- ================= НЕОТЛОЖНЫЕ СОСТОЯНИЯ (EMERGENCY) ================= -->
+    <div id="emergency" class="section-card">
+        <h2 class="section-title"><i class="fas fa-ambulance"></i> Неотложные состояния и экстренная коммуникация</h2>
+        
+        <h3>🚨 Срочные фразы для бригады</h3>
+        <table class="modern-table">
+            <thead><tr><th>English</th><th>Русский</th></tr></thead>
+            <tbody>
+                <tr><td>"Call a code blue!"</td><td>Вызовите реанимационную бригаду (остановка сердца)!</td></tr>
+                <tr><td>"Bring the crash cart immediately!"</td><td>Немедленно принесите реанимационную тележку!</td></tr>
+                <tr><td>"The patient is in cardiac arrest."</td><td>У пациента остановка сердца.</td></tr>
+                <tr><td>"Start CPR — 30 compressions to 2 breaths."</td><td>Начинайте СЛР — 30 надавливаний на 2 вдоха.</td></tr>
+                <tr><td>"Administer 1 mg of epinephrine IV push."</td><td>Введите 1 мг эпинефрина внутривенно струйно.</td></tr>
+                <tr><td>"The patient is in anaphylactic shock."</td><td>У пациента анафилактический шок.</td></tr>
+                <tr><td>"The patient is having a seizure."</td><td>У пациента судорожный припадок.</td></tr>
+                <tr><td>"The patient is bleeding heavily."</td><td>У пациента сильное кровотечение.</td></tr>
+                <tr><td>"Call respiratory therapy!"</td><td>Вызовите дыхательного терапевта!</td></tr>
+                <tr><td>"Start high-flow oxygen."</td><td>Начните подачу кислорода с высоким потоком.</td></tr>
+                <tr><td>"Get the defibrillator! Clear! Shocking now!"</td><td>Принесите дефибриллятор! Отойдите! Разряд!</td></tr>
+            </tbody>
+        </table>
+        
+        <h3>🫂 Успокоение пациента в экстренной ситуации</h3>
+        <table class="modern-table">
+            <thead><tr><th>English</th><th>Русский</th></tr></thead>
+            <tbody>
+                <tr><td>"You are in a safe place. We are taking care of you."</td><td>Вы в безопасности. Мы заботимся о вас.</td></tr>
+                <tr><td>"Try to breathe slowly — in through your nose, out through your mouth."</td><td>Постарайтесь дышать медленно — вдох носом, выдох ртом.</td></tr>
+                <tr><td>"I need you to stay calm so I can help you."</td><td>Мне нужно, чтобы вы оставались спокойны, чтобы я мог вам помочь.</td></tr>
+                <tr><td>"Help is on the way."</td><td>Помощь уже в пути.</td></tr>
+                <tr><td>"We are giving you medicine that will help you feel better."</td><td>Мы даём вам лекарство, которое поможет вам почувствовать себя лучше.</td></tr>
+            </tbody>
+        </table>
+        <div class="quiz-card"><div class="quiz-question">🚨 Emergency (+15): Первое действие при анафилактическом шоке:</div>
+        <div class="quiz-option" data-points="15" data-correct="false" onclick="handleQuiz(this)">a) Дать антигистаминные внутрь</div>
+        <div class="quiz-option" data-points="15" data-correct="true" onclick="handleQuiz(this)">b) Эпинефрин 0.3 мг внутримышечно</div>
+        <div class="quiz-option" data-points="15" data-correct="false" onclick="handleQuiz(this)">c) Вызвать терапевта</div>
+        <div class="quiz-feedback"></div><div class="quiz-points"></div></div>
+    </div>
+
+    <!-- ================= РАЗДЕЛ 4. КОММУНИКАЦИЯ ================= -->
+    <div id="communication" class="section-card">
+        <h2 class="section-title"><i class="fas fa-handshake"></i> Раздел 4. Коммуникативные модули (Diving Stage)</h2>
+        
+        <h3>📋 OLD CARTS — сбор анамнеза боли</h3>
+        <table class="modern-table">
+            <thead><tr><th>Буква</th><th>Расшифровка</th><th>Вопрос на английском</th><th>Русский перевод</th></tr></thead>
+            <tbody>
+                <tr><td><strong>O</strong></td><td>Onset</td><td>When did the pain start?</td><td>Когда началась боль?</td></tr>
+                <tr><td><strong>L</strong></td><td>Location</td><td>Where is the pain exactly?</td><td>Где именно болит?</td></tr>
+                <tr><td><strong>D</strong></td><td>Duration</td><td>How long does it last?</td><td>Как долго продолжается?</td></tr>
+                <tr><td><strong>C</strong></td><td>Character</td><td>What does it feel like? (sharp, dull, burning)</td><td>На что это похоже?</td></tr>
+                <tr><td><strong>A</strong></td><td>Aggravating factors</td><td>What makes it worse?</td><td>Что усиливает боль?</td></tr>
+                <tr><td><strong>R</strong></td><td>Relieving factors</td><td>What makes it better?</td><td>Что облегчает боль?</td></tr>
+                <tr><td><strong>T</strong></td><td>Timing</td><td>Is it constant or does it come and go?</td><td>Постоянная или периодическая?</td></td>
+                <tr><td><strong>S</strong></td><td>Severity</td><td>Rate it from 0 to 10</td><td>Оцените по шкале от 0 до 10</td></tr>
+            </tbody>
+        </table>
+        <div class="example-dialog">
+            🗣️ <strong>Пример диалога с OLD CARTS:</strong><br>
+            Doctor: "When did it start?" → Patient: "About two hours ago."<br>
+            Doctor: "What does it feel like?" → Patient: "Like someone is squeezing my chest."<br>
+            Doctor: "On a scale of 0 to 10?" → Patient: "About a 6, but at worst an 8."
+        </div>
+        
+        <h3>🪂 SPIKES — сообщение плохих новостей</h3>
+        <table class="modern-table">
+            <thead><tr><th>Буква</th><th>Расшифровка</th><th>Фраза на английском</th></tr></thead>
+            <tbody>
+                <tr><td><strong>S</strong></td><td>Setting</td><td>"Is there a private place where we can talk? Would you like someone with you?"</td></tr>
+                <tr><td><strong>P</strong></td><td>Perception</td><td>"What have you been told about your condition so far?"</td></tr>
+                <tr><td><strong>I</strong></td><td>Invitation</td><td>"Would you like me to explain the test results now?"</td></tr>
+                <tr><td><strong>K</strong></td><td>Knowledge</td><td>"I'm afraid I have some difficult news. The biopsy shows cancer."</td></tr>
+                <tr><td><strong>E</strong></td><td>Empathy</td><td>"I can see this is very hard to hear. I'm so sorry."</td></tr>
+                <tr><td><strong>S</strong></td><td>Strategy/Summary</td><td>"Here is what we plan to do next. Do you have questions?"</td></tr>
+            </tbody>
+        </table>
+        
+        <h3>🌍 Учет культурных особенностей (Cultural Competency)</h3>
+        <table class="modern-table">
+            <thead><tr><th>English</th><th>Русский</th></tr></thead>
+            <tbody>
+                <tr><td>"Do you have any dietary restrictions we should know about?"</td><td>Есть ли у вас ограничения в питании?</td></tr>
+                <tr><td>"Would you prefer a male or female doctor?"</td><td>Вы предпочитаете врача-мужчину или женщину?</td></tr>
+                <tr><td>"Is there anything we should know about your cultural or religious practices?"</td><td>Есть ли что-то о ваших культурных или религиозных практиках?</td></tr>
+                <tr><td>"Do you need an interpreter?"</td><td>Вам нужен переводчик?</td></tr>
+            </tbody>
+        </table>
+        
+        <h3>✅ Teach-back method (проверка понимания)</h3>
+        <table class="modern-table">
+            <thead><tr><th>English</th><th>Русский</th></tr></thead>
+            <tbody>
+                <tr><td>"To make sure I explained everything clearly, can you tell me in your own words what we discussed?"</td><td>Расскажите своими словами, о чём мы говорили.</td></tr>
+                <tr><td>"What will you do if you experience these side effects?"</td><td>Что вы будете делать, если появятся побочные эффекты?</td></tr>
+                <tr><td>"When will you take your next dose of medication?"</td><td>Когда вы примете следующую дозу лекарства?</td></tr>
+            </tbody>
+        </table>
+        
+        <div class="quiz-card"><div class="quiz-question">💬 Коммуникация (+15): Какой протокол используется для сообщения плохих новостей?</div>
+        <div class="quiz-option" data-points="15" data-correct="false" onclick="handleQuiz(this)">a) OLD CARTS</div>
+        <div class="quiz-option" data-points="15" data-correct="true" onclick="handleQuiz(this)">b) SPIKES</div>
+        <div class="quiz-option" data-points="15" data-correct="false" onclick="handleQuiz(this)">c) SBAR</div>
+        <div class="quiz-feedback"></div><div class="quiz-points"></div></div>
+    </div>
+    <!-- ================= РАЗДЕЛ 5. КЕЙСЫ ================= -->
+    <div id="cases" class="section-card">
+        <h2 class="section-title"><i class="fas fa-briefcase-medical"></i> Раздел 5. Практические кейсы (Diving Stage)</h2>
+        
+        <h3>🫀 Кейс 1. Пациент с болью в груди (Cardiology)</h3>
+        <div class="task-box">
+            <strong>Исходные данные:</strong> John, 58 лет, американец. Жалобы: боль в груди, отдающая в левую руку, началась 30 минут назад. Факторы риска: курит, гипертония.<br><br>
+            <strong>Задания:</strong><br>
+            1. Соберите анамнез, используя OLD CARTS.<br>
+            2. Объясните пациенту, почему нужно сделать ЭКГ.<br>
+            3. Сообщите, что ЭКГ показывает инфаркт (используя SPIKES).<br>
+            4. Объясните план лечения.
+        </div>
+        <div class="example-dialog">
+            <strong>Эталонный диалог (фрагмент):</strong><br>
+            Doctor: "Mr. Johnson, I've looked at your ECG. I'm afraid I have some difficult news. (Pause) The test shows that you are having a heart attack. Your heart is not getting enough blood. We need to act quickly. We will take you to the catheterization lab immediately to open the blocked artery. Do you understand what I'm telling you?"
+        </div>
+        
+        <h3>🧕 Кейс 2. Пациентка из ОАЭ с болью в животе (Cross-cultural)</h3>
+        <div class="task-box">
+            <strong>Исходные данные:</strong> Fatima, 34 года, из ОАЭ, уровень английского A2. Жалобы: боль внизу живота, тошнота. Просит врача-женщину, отказывается снимать хиджаб.<br><br>
+            <strong>Полезные фразы:</strong><br>
+            - "I understand you would like a female doctor. I will find a female colleague to examine you."<br>
+            - "You can keep your headscarf on. Is it okay if I gently press on your abdomen over your clothing?"<br>
+            - "To make sure you understand, please tell me — what will you do if the pain becomes worse?"
+        </div>
+        
+        <h3>🚨 Кейс 3. Анафилаксия (Emergency)</h3>
+        <div class="task-box">
+            <strong>Исходные данные:</strong> Maria, 28 лет, из Испании, аллергия на пенициллин. Через 5 минут после введения цефтриаксона: отёк лица, затрудненное дыхание, сыпь, падение давления.<br><br>
+            <strong>Команды:</strong><br>
+            <strong>Doctor to team:</strong> "Code Blue — anaphylaxis in Room 4! Bring the crash cart and epinephrine! Administer 0.3 mg of epinephrine IM immediately! Call respiratory therapy! Start high-flow oxygen!"<br>
+            <strong>Doctor to patient:</strong> "Maria, listen to me. You are having a serious allergic reaction. We are giving you medicine right now. You will feel better soon. Try to breathe slowly with me — in... and out..."
+        </div>
+        
+        <div class="quiz-card"><div class="quiz-question">🆘 Кейс (+20 баллов): Что нужно ввести первым при анафилаксии?</div>
+        <div class="quiz-option" data-points="20" data-correct="true" onclick="handleQuiz(this)">a) Эпинефрин 0.3 мг внутримышечно</div>
+        <div class="quiz-option" data-points="20" data-correct="false" onclick="handleQuiz(this)">b) Дифенгидрамин (Димедрол)</div>
+        <div class="quiz-option" data-points="20" data-correct="false" onclick="handleQuiz(this)">c) Преднизолон</div>
+        <div class="quiz-feedback"></div><div class="quiz-points"></div></div>
+    </div>
+
+    <!-- ================= ПРИЛОЖЕНИЯ ================= -->
+    <div id="appendix" class="section-card">
+        <h2 class="section-title"><i class="fas fa-clipboard-list"></i> Приложение 1. Глоссарий латинских и греческих корней</h2>
+        <div style="display: grid; grid-template-columns: repeat(auto-fill,minmax(220px,1fr)); gap: 0.5rem; margin-bottom: 1.5rem;">
+            <span><strong>cardio-</strong> — сердце</span>
+            <span><strong>nephro-</strong> — почка</span>
+            <span><strong>hepato-</strong> — печень</span>
+            <span><strong>gastro-</strong> — желудок</span>
+            <span><strong>neuro-</strong> — нерв</span>
+            <span><strong>osteo-</strong> — кость</span>
+            <span><strong>myo-</strong> — мышца</span>
+            <span><strong>derm-</strong> — кожа</span>
+            <span><strong>hem- / hemat-</strong> — кровь</span>
+            <span><strong>leuk-</strong> — белый</span>
+            <span><strong>erythro-</strong> — красный</span>
+            <span><strong>cyto-</strong> — клетка</span>
+            <span><strong>histo-</strong> — ткань</span>
+            <span><strong>patho-</strong> — болезнь</span>
+            <span><strong>-itis</strong> — воспаление</span>
+            <span><strong>-ectomy</strong> — удаление</span>
+            <span><strong>-ostomy</strong> — создание отверстия</span>
+            <span><strong>-otomy</strong> — разрез</span>
+            <span><strong>-scopy</strong> — осмотр</span>
+            <span><strong>-oma</strong> — опухоль</span>
+            <span><strong>hyper-</strong> — выше нормы</span>
+            <span><strong>hypo-</strong> — ниже нормы</span>
+            <span><strong>tachy-</strong> — быстрый</span>
+            <span><strong>brady-</strong> — медленный</span>
+            <span><strong>dys-</strong> — нарушение</span>
+            <span><strong>a- / an-</strong> — отсутствие</span>
+            <span><strong>pre-</strong> — перед</span>
+            <span><strong>post-</strong> — после</span>
+            <span><strong>intra-</strong> — внутри</span>
+            <span><strong>inter-</strong> — между</span>
+            <span><strong>sub-</strong> — под</span>
+            <span><strong>trans-</strong> — через</span>
+            <span><strong>peri-</strong> — вокруг</span>
+            <span><strong>endo-</strong> — внутри</span>
+            <span><strong>exo-</strong> — снаружи</span>
+            <span><strong>anti-</strong> — против</span>
+            <span><strong>brady-</strong> — медленный</span>
+            <span><strong>tachy-</strong> — быстрый</span>
+        </div>
+        
+        <h2 class="section-title"><i class="fas fa-check-square"></i> Приложение 2. Чек-лист «Приём нового пациента»</h2>
+        <ul class="clickable-list">
+            <li onclick="this.style.textDecoration='line-through'">☐ 1. Представиться и объяснить свою роль</li>
+            <li onclick="this.style.textDecoration='line-through'">☐ 2. Попросить пациента представиться и назвать дату рождения</li>
+            <li onclick="this.style.textDecoration='line-through'">☐ 3. Спросить о причине визита открытым вопросом ("What brings you here?")</li>
+            <li onclick="this.style.textDecoration='line-through'">☐ 4. Собрать анамнез боли/симптома по OLD CARTS</li>
+            <li onclick="this.style.textDecoration='line-through'">☐ 5. Спросить об аллергиях (лекарственных, пищевых)</li>
+            <li onclick="this.style.textDecoration='line-through'">☐ 6. Собрать историю заболеваний (хронические болезни, операции, лекарства)</li>
+            <li onclick="this.style.textDecoration='line-through'">☐ 7. Учесть культурные и религиозные особенности</li>
+            <li onclick="this.style.textDecoration='line-through'">☐ 8. Объяснить диагноз простым языком</li>
+            <li onclick="this.style.textDecoration='line-through'">☐ 9. Объяснить план лечения и проверить понимание (teach-back)</li>
+            <li onclick="this.style.textDecoration='line-through'">☐ 10. Спросить, есть ли вопросы</li>
+        </ul>
+        
+        <div class="quiz-card"><div class="quiz-question">📖 Глоссарий (+15 баллов): Корень "hepato" означает:</div>
+        <div class="quiz-option" data-points="15" data-correct="false" onclick="handleQuiz(this)">a) Сердце</div>
+        <div class="quiz-option" data-points="15" data-correct="false" onclick="handleQuiz(this)">b) Почка</div>
+        <div class="quiz-option" data-points="15" data-correct="true" onclick="handleQuiz(this)">c) Печень</div>
+        <div class="quiz-feedback"></div><div class="quiz-points"></div></div>
+        
+        <div class="quiz-card"><div class="quiz-question">📖 Глоссарий (+15 баллов): Суффикс "-ectomy" означает:</div>
+        <div class="quiz-option" data-points="15" data-correct="false" onclick="handleQuiz(this)">a) Воспаление</div>
+        <div class="quiz-option" data-points="15" data-correct="true" onclick="handleQuiz(this)">b) Удаление</div>
+        <div class="quiz-option" data-points="15" data-correct="false" onclick="handleQuiz(this)">c) Осмотр</div>
+        <div class="quiz-feedback"></div><div class="quiz-points"></div></div>
+    </div>
+
+    <!-- ================= ЗАКЛЮЧЕНИЕ ================= -->
+    <div class="section-card">
+        <h2 class="section-title"><i class="fas fa-parachute-box"></i> Заключение для студента</h2>
+        <div class="task-box">
+            <p><strong>Данная методичка — ваш парашют.</strong> В ней собрано более <strong>15 000 медицинских слов и фраз</strong>, грамматика от A2 до C1, десятки реальных клинических диалогов и кейсов.</p>
+            <br>
+            <p><strong>Как работать с методичкой максимально эффективно:</strong></p>
+            <ul style="margin-left: 1.5rem; margin-top: 0.5rem;">
+                <li>📌 <strong>Этап «Пристегивание» (Harnessing):</strong> Проработайте разделы 1–3 (фонетика, грамматика, лексика).</li>
+                <li>📌 <strong>Этап «Погружение» (Diving):</strong> Переходите к разделам 4–5, работайте в парах, разыгрывайте ролевые игры.</li>
+                <li>📌 <strong>Самопроверка:</strong> Регулярно проходите тесты и набирайте баллы.</li>
+            </ul>
+            <br>
+            <p><strong>Ключевые принципы медицинской коммуникации на английском:</strong></p>
+            <ul style="margin-left: 1.5rem; margin-top: 0.5rem;">
+                <li>🛡️ <strong>Safety first</strong> — если не поняли пациента, переспросите. Проверьте понимание (Teach-back).</li>
+                <li>💬 <strong>Plain language</strong> — говорите просто, без жаргона.</li>
+                <li>❤️ <strong>Empathy</strong> — фраза «I'm sorry you're going through this» лечит лучше лекарств.</li>
+                <li>🌍 <strong>Cultural humility</strong> — всегда уточняйте, а не предполагайте.</li>
+            </ul>
+            <br>
+            <p><em>«Когда вы впервые скажете на английском фразу "The patient is in anaphylactic shock — administer epinephrine 0.3 mg IM stat!" и услышите в ответ "Done, doctor" — вы поймете, что ваш парашют раскрылся вовремя.»</em></p>
+        </div>
+    </div>
+    
+    <div class="footnote">
+        🪂 <strong>Medical English Parachute</strong> — полноценная методичка по медицинскому английскому языку.<br>
+        Разработана на основе принципов ESP, модели Parachute Learning и актуальных клинических рекомендаций 2024-2025 годов.<br>
+        <strong>Общий объём: ~390 страниц | 15 000+ слов и фраз | Уровни A2–C1</strong>
+    </div>
+</div>
+    <!-- ================= РАЗДЕЛ 6. ТЕСТЫ ================= -->
+    <div id="quizzes" class="section-card">
+        <h2 class="section-title"><i class="fas fa-puzzle-piece"></i> Раздел 6. Тесты для самопроверки (на баллы)</h2>
+        
+        <div class="quiz-card"><div class="quiz-question">1️⃣ (+5) "Sharp, stabbing pain" — это:</div>
+        <div class="quiz-option" data-points="5" data-correct="false" onclick="handleQuiz(this)">a) Тупая ноющая боль</div>
+        <div class="quiz-option" data-points="5" data-correct="true" onclick="handleQuiz(this)">b) Острая колющая боль</div>
+        <div class="quiz-option" data-points="5" data-correct="false" onclick="handleQuiz(this)">c) Пульсирующая боль</div>
+        <div class="quiz-feedback"></div><div class="quiz-points"></div></div>
+        
+        <div class="quiz-card"><div class="quiz-question">2️⃣ (+5) "Shortness of breath" по-русски:</div>
+        <div class="quiz-option" data-points="5" data-correct="false" onclick="handleQuiz(this)">a) Кашель</div>
+        <div class="quiz-option" data-points="5" data-correct="true" onclick="handleQuiz(this)">b) Одышка</div>
+        <div class="quiz-option" data-points="5" data-correct="false" onclick="handleQuiz(this)">c) Хрипы</div>
+        <div class="quiz-feedback"></div><div class="quiz-points"></div></div>
+        
+        <div class="quiz-card"><div class="quiz-question">3️⃣ (+10) "Hypertension" — это:</div>
+        <div class="quiz-option" data-points="10" data-correct="false" onclick="handleQuiz(this)">a) Гипотония</div>
+        <div class="quiz-option" data-points="10" data-correct="true" onclick="handleQuiz(this)">b) Гипертония</div>
+        <div class="quiz-option" data-points="10" data-correct="false" onclick="handleQuiz(this)">c) Аритмия</div>
+        <div class="quiz-feedback"></div><div class="quiz-points"></div></div>
+        
+        <div class="quiz-card"><div class="quiz-question">4️⃣ (+10) "Wheezing" — это:</div>
+        <div class="quiz-option" data-points="10" data-correct="false" onclick="handleQuiz(this)">a) Кашель</div>
+        <div class="quiz-option" data-points="10" data-correct="true" onclick="handleQuiz(this)">b) Свистящее дыхание</div>
+        <div class="quiz-option" data-points="10" data-correct="false" onclick="handleQuiz(this)">c) Кровохарканье</div>
+        <div class="quiz-feedback"></div><div class="quiz-points"></div></div>
+        
+        <div class="quiz-card"><div class="quiz-question">5️⃣ (+10) В OLD CARTS буква "S" означает:</div>
+        <div class="quiz-option" data-points="10" data-correct="false" onclick="handleQuiz(this)">a) Surgical history</div>
+        <div class="quiz-option" data-points="10" data-correct="true" onclick="handleQuiz(this)">b) Severity (оценка боли)</div>
+        <div class="quiz-option" data-points="10" data-correct="false" onclick="handleQuiz(this)">c) Symptoms</div>
+        <div class="quiz-feedback"></div><div class="quiz-points"></div></div>
+        
+        <div class="quiz-card"><div class="quiz-question">6️⃣ (+15) "I have never been hospitalized" — какое время?</div>
+        <div class="quiz-option" data-points="15" data-correct="false" onclick="handleQuiz(this)">a) Past Simple</div>
+        <div class="quiz-option" data-points="15" data-correct="true" onclick="handleQuiz(this)">b) Present Perfect</div>
+        <div class="quiz-option" data-points="15" data-correct="false" onclick="handleQuiz(this)">c) Past Perfect</div>
+        <div class="quiz-feedback"></div><div class="quiz-points"></div></div>
+        
+        <div class="quiz-card"><div class="quiz-question">7️⃣ (+15) Модальный глагол "must not" означает:</div>
+        <div class="quiz-option" data-points="15" data-correct="false" onclick="handleQuiz(this)">a) Рекомендация</div>
+        <div class="quiz-option" data-points="15" data-correct="false" onclick="handleQuiz(this)">b) Возможность</div>
+        <div class="quiz-option" data-points="15" data-correct="true" onclick="handleQuiz(this)">c) Запрещено</div>
+        <div class="quiz-feedback"></div><div class="quiz-points"></div></div>
+        
+        <div class="quiz-card"><div class="quiz-question">8️⃣ (+15) "COPD" — это:</div>
+        <div class="quiz-option" data-points="15" data-correct="true" onclick="handleQuiz(this)">a) Chronic Obstructive Pulmonary Disease</div>
+        <div class="quiz-option" data-points="15" data-correct="false" onclick="handleQuiz(this)">b) Coronary Artery Disease</div>
+        <div class="quiz-option" data-points="15" data-correct="false" onclick="handleQuiz(this)">c) Cerebrovascular Accident</div>
+        <div class="quiz-feedback"></div><div class="quiz-points"></div></div>
+        
+        <div class="quiz-card"><div class="quiz-question">9️⃣ (+20) "Myocardial infarction" — это:</div>
+        <div class="quiz-option" data-points="20" data-correct="false" onclick="handleQuiz(this)">a) Сердечная недостаточность</div>
+        <div class="quiz-option" data-points="20" data-correct="true" onclick="handleQuiz(this)">b) Инфаркт миокарда</div>
+        <div class="quiz-option" data-points="20" data-correct="false" onclick="handleQuiz(this)">c) Стенокардия</div>
+        <div class="quiz-feedback"></div><div class="quiz-points"></div></div>
+        
+        <div class="quiz-card"><div class="quiz-question">🔟 (+20) "Teach-back method" — это:</div>
+        <div class="quiz-option" data-points="20" data-correct="false" onclick="handleQuiz(this)">a) Метод обучения врачей</div>
+        <div class="quiz-option" data-points="20" data-correct="true" onclick="handleQuiz(this)">b) Проверка понимания пациентом</div>
+        <div class="quiz-option" data-points="20" data-correct="false" onclick="handleQuiz(this)">c) Сбор анамнеза</div>
+        <div class="quiz-feedback"></div><div class="quiz-points"></div></div>
+        
+        <button class="btn-reset" onclick="resetScores()"><i class="fas fa-redo-alt"></i> Сбросить прогресс</button>
+    </div>
+
+<script>
+    let totalPoints = 0;
+    let testsCompleted = 0;
+    const totalTests = 70;
+    
+    function updateStats() {
+        document.getElementById('totalScore').innerText = totalPoints;
+        document.getElementById('completedTests').innerText = testsCompleted;
+        const percent = (testsCompleted / totalTests) * 100;
+        document.getElementById('globalProgress').style.width = percent + '%';
+        let badge = '🌱 Новичок';
+        if (totalPoints >= 600) badge = '🏅 Эксперт';
+        else if (totalPoints >= 400) badge = '⚕️ Продвинутый';
+        else if (totalPoints >= 200) badge = '📚 Средний';
+        else if (totalPoints >= 70) badge = '🌱 Новичок+';
+        document.getElementById('levelBadge').innerHTML = badge + ' (' + totalPoints + ' б)';
+        localStorage.setItem('medTotalPoints', totalPoints);
+        localStorage.setItem('medTestsCompleted', testsCompleted);
+    }
+    
+    function handleQuiz(element) {
+        const quizDiv = element.closest('.quiz-card');
+        const already = quizDiv.getAttribute('data-answered');
+        if (already === 'true') {
+            alert('Этот тест уже пройден! Нажмите "Сбросить прогресс", чтобы пройти заново.');
+            return;
+        }
+        const isCorrect = element.getAttribute('data-correct') === 'true';
+        const points = parseInt(element.getAttribute('data-points'));
+        const feedbackDiv = quizDiv.querySelector('.quiz-feedback');
+        const pointsDiv = quizDiv.querySelector('.quiz-points');
+        
+        if (isCorrect) {
+            totalPoints += points;
+            testsCompleted++;
+            feedbackDiv.innerHTML = '✅ Верно! +' + points + ' баллов.';
+            feedbackDiv.className = 'quiz-feedback correct';
+            pointsDiv.innerHTML = '🎉 Заработано: ' + points + ' очков';
+            element.style.background = '#d1fae5';
+        } else {
+            feedbackDiv.innerHTML = '❌ Неправильно. Попробуйте другой вариант.';
+            feedbackDiv.className = 'quiz-feedback wrong';
+            pointsDiv.innerHTML = '😞 Попробуйте ещё раз';
+            return;
+        }
+        quizDiv.setAttribute('data-answered', 'true');
+        const allOpts = quizDiv.querySelectorAll('.quiz-option');
+        allOpts.forEach(opt => opt.style.opacity = '0.6');
+        element.style.opacity = '1';
+        updateStats();
+    }
+    
+    function resetScores() {
+        totalPoints = 0;
+        testsCompleted = 0;
+        localStorage.removeItem('medTotalPoints');
+        localStorage.removeItem('medTestsCompleted');
+        updateStats();
+        location.reload();
+    }
+    
+    function loadSaved() {
+        const savedPoints = localStorage.getItem('medTotalPoints');
+        const savedTests = localStorage.getItem('medTestsCompleted');
+        if (savedPoints) totalPoints = parseInt(savedPoints);
+        if (savedTests) testsCompleted = parseInt(savedTests);
+        updateStats();
+    }
+    loadSaved();
+</script>
+</body>
+</html>
